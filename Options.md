@@ -80,6 +80,7 @@ Whether to automatically highlight values after a search, or not.
 ### getIdProperty
 Allows to specify a function that returns the name of the id property of displayed objects. By default; these properties will be looked for inside the table collection: "id", "_id", "guid", "_guid".
 * type: function
+
 Example:
 ```js
 $("#content").kingtable({
