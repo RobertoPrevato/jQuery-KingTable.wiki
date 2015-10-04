@@ -247,6 +247,7 @@ The KingTable objects are all accessible, and this is intentional, to allow prog
 As described above, the KingTable is designed to propose a default structure, just by analyzing its input collection (convention over configuration). To offer more control to the programmer, it features two objects to define columns schemas:
 * KingTable.Schemas.DefaultByType
 * KingTable.Schemas.DefaultByName
+
 They are both meant to be extended by the programmer who is using the KingTable widget; to define default schemas to follow personal conventions; preferences.
 ```js
 //example: defining a default column schema by names
