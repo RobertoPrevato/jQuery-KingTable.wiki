@@ -242,3 +242,8 @@ The KingTable objects are all accessible, and this is intentional, to allow prog
   $.KingTable.prototype.coreInit = function () {};
 })();
 ```
+
+## Defining columns schema default by property name
+As described above, the KingTable is designed to propose a default structure, just by analyzing its input collection. To offer more control to the programmer, it offers two objects to define columns schemas:
+* KingTable.Schemas.DefaultByType
+* KingTable.Schemas.DefaultByName
