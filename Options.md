@@ -9,7 +9,7 @@ When using the default Lodash connector (i.e. the functions to perform DOM manip
 * default: null
 
 ### data
-Specify a collection of items that must be displayed by the KingTable; making it a fixed table.
+Allows to specify the collection of items that must be displayed by the KingTable; making it a fixed table.
 * type: array
 
 ### columns
