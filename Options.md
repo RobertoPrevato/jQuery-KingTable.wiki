@@ -90,6 +90,31 @@ $("#content").kingtable({
 });
 ```
 
+## Raised events
+The jQuery-KingTable plugin make use of the events object, taken from the Backbone library. It is possible to define custom events and register custom event handlers.
+The default events raised by the KingTable are:
+### "missing-data"
+Raised when the server is not returning any object during the first ajax call; when the table need to know the items data structure; in order to build itself (e.g. columns).
+
+### "error"
+Raised when an error occurs, by default only while fetching data (i.e. after an AJAX call).
+```js
+$("#content").kingtable({
+  url: "/api/something"
+});
+//how to register a custom event handler to the error event:
+var table = $("#content").data("king-table");
+table.on("error", function () {
+  
+});
+```
+
+### "dispose"
+Raised when an instance of KingTable is disposed.
+
+### "search-qs-change"
+Raised when the search query string changes, because the user modified the url by typing into the browser url field.
+
 ## Defining new instantiable KingTable types
 The jQuery-KingTable plugin make use of the extend function, taken from the Backbone library. It is possible to obtain a new instantiable function, with overridden properties; calling the extend function of the KingTable object.
 ```js
