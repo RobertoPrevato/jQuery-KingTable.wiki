@@ -90,7 +90,7 @@ $("#content").kingtable({
 });
 ```
 
-## Raised events
+## Events
 The jQuery-KingTable plugin make use of the events object, taken from the Backbone library. It is possible to define custom events and register custom event handlers.
 The default events raised by the KingTable are:
 ### "missing-data"
