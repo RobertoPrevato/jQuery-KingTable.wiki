@@ -3,9 +3,54 @@
 Specify an initialize function to add custom initialization on top of the table core initialization.
 * type: function
 
+### id
+When using the default Lodash connector (i.e. the functions to perform DOM manipulation using jQuery and Lodash libraries); it is possible to specify an id that will be assigned to the generated html element, holding the table.
+* type: string
+* default: null
+
 ### data
 Specify a collection of items that must be displayed by the KingTable; making it a fixed table.
 * type: array
+
+### columns
+The jQuery-KingTable is designed to be propositive: it offers default values depending on the type of data structure it is going to display; while offering simple ways to customize the columns. The most common customization is to specify a display name for the columns. The name of the properties inside the columns option, must match the names of the items properties. Please refer to the section "columns options" for more information about the columns.
+```js
+$("#content").kingtable({
+  url: "/api/colors",
+  columns: {
+    name: "Name",
+    color: {
+      displayName: "Color",
+      template: "<span class=\"ui-color\" style=\"background-color:{{color}}\"></span>{%print($highlight(color))%}"
+    },
+    red: "Red",
+    green: "Green",
+    blue: "Blue",
+    hue: "Hue",
+    hslLight: "Light (HSL)",
+    hslSaturation: "Saturation (HSL)",
+    hsvSaturation: "Saturation (HSV)",
+    hsvValue: "Value (HSV)"
+  }
+});
+```
+
+### columnDefault
+The default column schema to use as a base for each column.
+* type: boolean
+* default:
+```js
+  columnDefault: {
+    name: '',
+    type: 'Text',
+    groupable: true,
+    sortable: true,
+    resizable: true,
+    allowSearch: true,
+    template: '##Name##',
+    hidden: false
+  },
+```
 
 ### rowCount
 Whether to display the row number or not.
@@ -89,6 +134,62 @@ $("#content").kingtable({
   }
 });
 ```
+
+## Columns options
+The following list describes the available columns options:
+### displayName
+The name that should be displayed inside the table header. By default, if not specified, the object property name is used. When instantiating a KingTable, it is possible to pass just the display name as column schema.
+* type: string
+* default: == property name
+
+### type
+Allows to define the column type; used by the object KingTable.Schemas.DefaultByType. Beware that this value doesn't represent the default JavaScript types, but something more descriptive. For example, in javascript typeof [] gives "Object"; but the KingTable object analyzer is more specific, and returns "array" as property type. When obtaining the columns schema; the KingTable first  analyzes the structure of the first item inside its collection; then applies the default properties by found type.
+* type: string
+* default: "Text"
+The object KingTable.Schemas.DefaultByType is meant to be extended with custom logic; following what is returned by the default object analyzer.
+```js
+//example: the default boolean schema for the jQuery-KingTable-Lodash connector
+_.extend(KingTable.Schemas.DefaultByType, {
+  boolean: function (columnSchema, objSchema) {
+    var editable = this.editableCheckboxes;
+    return {
+      sortable: true,
+      template: '<input class="ajax-checkbox" name="' + columnSchema.name + '" type="checkbox"{% if(' + columnSchema.name + ') {%} checked="checked"{% } %}' + (editable ? '' : ' disabled="disabled" readonly="readonly"') + ' />',
+      position: 990
+    };
+  }
+});
+```
+
+### groupable
+Whether this column should allow for grouping, or not. (Grouping feature is not implemented, yet)
+* type: boolean
+* default: true
+
+### sortable
+Whether this column should allow for sorting, or not.
+* type: boolean
+* default: true
+
+### resizable
+Whether this column should allow for resizing, or not.
+* type: boolean
+* default: true
+
+### allowSearch
+Whether this column should allow for searching into its property, or not. Please beware that the search is performed client side, only for fixed tables. Tables that require server side pagination, require the search to be performed server side, too (since the pagination depends upon the array of possible results)
+* type: boolean
+* default: true
+
+### template
+When using the default Lodash connector, the HTML template to use when building the table rows. The ##Name## placeholder is replaced with the property name.
+* type: string
+* default: "##Name##"
+
+### hidden
+Whether this column should be displayed, or not.
+* type: boolean
+* default: false
 
 ## Events
 The jQuery-KingTable plugin make use of the events object, taken from the Backbone library. It is possible to define custom events and register custom event handlers.
