@@ -244,6 +244,30 @@ The KingTable objects are all accessible, and this is intentional, to allow prog
 ```
 
 ## Defining columns schema default by property name
-As described above, the KingTable is designed to propose a default structure, just by analyzing its input collection. To offer more control to the programmer, it offers two objects to define columns schemas:
+As described above, the KingTable is designed to propose a default structure, just by analyzing its input collection (convention over configuration). To offer more control to the programmer, it features two objects to define columns schemas:
 * KingTable.Schemas.DefaultByType
 * KingTable.Schemas.DefaultByName
+They are both meant to be extended by the programmer who is using the KingTable widget; to define default schemas to follow personal conventions; preferences.
+```js
+//example: defining a default column schema by names
+_.extend(KingTable.Schemas.DefaultByName, {
+  someName: {
+    searchable: false
+  },
+  foo: {
+    hidden: true
+  }
+});
+
+//example: the default boolean schema for the jQuery-KingTable-Lodash connector
+_.extend(KingTable.Schemas.DefaultByType, {
+  boolean: function (columnSchema, objSchema) {
+    var editable = this.editableCheckboxes;
+    return {
+      sortable: true,
+      template: '<input class="ajax-checkbox" name="' + columnSchema.name + '" type="checkbox"{% if(' + columnSchema.name + ') {%} checked="checked"{% } %}' + (editable ? '' : ' disabled="disabled" readonly="readonly"') + ' />',
+      position: 990
+    };
+  }
+});
+```
