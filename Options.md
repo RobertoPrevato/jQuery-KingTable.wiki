@@ -90,8 +90,8 @@ $("#content").kingtable({
 });
 ```
 
-## Extending
-The jQuery-KingTable plugin make use of the extend function, taken from the Backbone library. It is possible to obtain a new instantiable function, with overridden properties; calling
+## Defining new instantiable KingTable types
+The jQuery-KingTable plugin make use of the extend function, taken from the Backbone library. It is possible to obtain a new instantiable function, with overridden properties; calling the extend function of the KingTable object.
 ```js
 var childtable = $.KingTable.extend({
   mixinAjaxPostData: function () {
@@ -101,4 +101,18 @@ var childtable = $.KingTable.extend({
 var instance = new childtable({
   url: "..."
 });
+```
+
+## Overriding functions globally
+The KingTable objects are all accessible, and this is intentional, to allow programmers override default functions, when needed. Default functions can be overridden this way:
+```js
+(function () {
+  //loading the kingtable core module, defined using R.js
+  var kingtable = R("kingtable-core");
+  //changing its prototype, for example:
+  kingtable.prototype.coreInit = function () {};
+
+  //or... using the reference stored inside jQuery
+  $.KingTable.prototype.coreInit = function () {};
+})();
 ```
