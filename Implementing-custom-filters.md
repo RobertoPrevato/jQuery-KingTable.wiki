@@ -70,7 +70,7 @@ The KingTable widget offers few methods to obtain the custom filters HTML. Given
 * an actual HTML
 * overriding the base function **getCustomFiltersView**
 
-## Limitations of the widget
+## How to define custom event handlers
 Like most things, the KingTable is not perfect. Its quality of being independent from other libraries, comes to the price that, to built HTML and define events handlers; is necessary to follow "its way", which consists in using jQuery, Lodash and plain JavaScript. For example, currently the base code doesn't offer the opportunity to handle the custom view using the Knockout or the Angular view engines.
 
 That being said, the KingTable offers methods to define event handlers that are adopted from Backbone library, and are well organized.
