@@ -65,13 +65,9 @@ To work this way, though, the KingTable expects the form elements to have a "nam
 
 ## How the custom filters view can be defined
 The KingTable widget offers few methods to obtain the custom filters HTML. Given the "filtersView" option, it may represent:
-
 1. the id of an element that contains the html template (normally, a script type="text/html" element)
-
 2. the name of a property, inside $.KingTable.Templates object, whose value is html
-
 3. an actual HTML
-
 4. overriding the base function **getCustomFiltersView**
 
 ## Limitations of the widget
