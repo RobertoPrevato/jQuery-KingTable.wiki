@@ -31,7 +31,7 @@ This example shows how to override base functions, by using the constructor:
 var instance = new $.KingTable({
   //options as first parameter
 }, {
-  //the second parameters; will be used to extend directly the instance, even overriding base functions
+  //the second parameter is used to extend directly the instance, even overriding base functions
   mixinAjaxPostData: function () {
     //overrides the base mixinAjaxPostData
   }
