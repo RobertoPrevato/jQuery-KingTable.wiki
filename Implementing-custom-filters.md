@@ -7,6 +7,7 @@ The file *custom-filters.html*, included in the source code, contains a working 
 
 As explained in other parts of the documentation; in order to see the example, is necessary to use a web server. Since the web server needs to implement certain methods, which are called by the client code using AJAX; it is recommended to use the provided [Flask](http://flask.pocoo.org/) development server.
 
+![custom-filters.html](http://ugrose.com/content/demos/kingtable/images/custom-filters.png)
 ## Code example
 This example shows how to implement a custom filters page:
 First, it is necessary to define an html template that will be used by the Lodash.template function; for example:
