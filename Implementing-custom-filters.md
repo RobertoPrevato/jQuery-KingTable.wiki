@@ -44,8 +44,8 @@ Then, it is necessary to use it:
 ```js
   //add reference to window, just for debugging purpose
   $("#content").kingtable({
-    id: "colors-table",
-    url: "/api/colors",
+    id: "...",
+    url: "...",
     filtersView: "custom-filters"// <--- this tells the KingTable to build a filters view
   });
 ```
@@ -71,6 +71,31 @@ The KingTable widget offers few methods to obtain the custom filters HTML. Given
 * overriding the base function **getCustomFiltersView**
 
 ## Limitations of the widget
-Like most things, the KingTable is not perfect. Its quality of being independent from other libraries, comes to the price that, to built HTML and define events handlers; it is necessary to work "low level". For example, currently the base code doesn't offer the opportunity to handle the custom view using the Knockout or the Angular view engines.
+Like most things, the KingTable is not perfect. Its quality of being independent from other libraries, comes to the price that, to built HTML and define events handlers; is necessary to follow "its way", which consists in using jQuery, Lodash and plain JavaScript. For example, currently the base code doesn't offer the opportunity to handle the custom view using the Knockout or the Angular view engines.
 
-That being said, the KingTable offers methods to define event handlers that are adopted from Backbone library, and are quite well organized.
+That being said, the KingTable offers methods to define event handlers that are adopted from Backbone library, and are well organized.
+For example:
+```html
+  <script id="custom-filters" type="text/html">
+    <div>
+      <button id="button-a">Button A</button>
+      <button id="button-b">Button B</button>
+    </div>
+  </script>
+```
+Then, define event handlers for button-a and button-b, this way:
+```js
+  $("#content").kingtable({
+    url: "...",
+    events: {
+      "click #button-a": function (e) {
+        //this is the instance of KingTable
+        //e is the instance of jQuery event
+        //to obtain the clicked element, use e.currentTarget
+      },
+      "click #button-b": function (e) {
+        //button-b click event handler
+      }
+    }
+  });
+```
