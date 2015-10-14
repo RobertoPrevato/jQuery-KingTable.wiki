@@ -2,8 +2,9 @@ This documentation explains how to implement custom filters view, using the prov
 
 ## Example included in the source code
 The file *custom-filters.html*, included in the source code, contains a working example of custom filters view. Please notice that:
-* it implements _only_ the client side code; (filtering of results array is not implemented)
-* the objective of this example is actually to only show how the front end can be implemented using the plugin 
+* it implements _only_ the client side code; (the actual server side filtering is not implemented)
+* the objective of this example is only to show how the front end can be implemented using the plugin 
+
 As explained in other parts of the documentation; in order to see the example, is necessary to use a web server. Since the web server needs to implement certain methods, which are called by the client code using AJAX; it is recommended to use the provided [Flask](http://flask.pocoo.org/) development server.
 
 ## Code example
@@ -41,12 +42,10 @@ First, it is necessary to define an html template that will be used by the Lodas
 
 Then, it is necessary to use it:
 ```js
-      //add reference to window, just for debugging purpose
-      $("#content").kingtable({
-        id: "colors-table",
-        url: "/api/colors",
-        filtersView: "custom-filters"// <--- this tells the KingTable to build a filters view
-        //... other options
-      });
-    })();
+  //add reference to window, just for debugging purpose
+  $("#content").kingtable({
+    id: "colors-table",
+    url: "/api/colors",
+    filtersView: "custom-filters"// <--- this tells the KingTable to build a filters view
+  });
 ```
