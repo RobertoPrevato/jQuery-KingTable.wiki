@@ -53,12 +53,12 @@ Then, it is necessary to use it:
 ## What the widget is doing internally
 When defining a custom filters view, by default, the KingTable widget is performing automatically many operations, that are useful in most scenarios:
 
-1. automatical binding between the view and the model: it reads automatically values from: input, select, textarea elements; supporting checkboxes and radios.
-2. automatical binding between the filters and the page query string: useful for usability, since the url  of the page describes the content which is displayed due to filters
-3. creation of the view and of an "Advanced Filters" button, to toggle the filters view
-4. if the template includes a button with class "btn-clear-filters"; it works automatically as a "clear filters" button
-5. custom filters are automatically sent to the server side, when fetching collections
-6. shots to the server side, to refresh the collection, happen automatically as the user types into the fields, changes the selected item of select elements; clicks on checkboxes or radios
+* automatical binding between the view and the model: it reads automatically values from: input, select, textarea elements; supporting checkboxes and radios.
+* automatical binding between the filters and the page query string: useful for usability, since the url  of the page describes the content which is displayed due to filters
+* creation of the view and of an "Advanced Filters" button, to toggle the filters view
+* if the template includes a button with class "btn-clear-filters"; it works automatically as a "clear filters" button
+* custom filters are automatically sent to the server side, when fetching collections
+* shots to the server side, to refresh the collection, happen automatically as the user types into the fields, changes the selected item of select elements; clicks on checkboxes or radios
 
 **Nota Bene:**
 To work this way, though, the KingTable expects the form elements to have a "name" defined. This is standard html, and a old-school standard. The filters information sent to the server side contains these names, associated with the values.
