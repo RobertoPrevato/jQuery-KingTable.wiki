@@ -78,6 +78,11 @@ For example:
 ```html
   <script id="custom-filters" type="text/html">
     <div>
+      <select id="some-select">
+        <option value="a">A</option>
+        <option value="b">B</option>
+        <option value="c">C</option>
+      </select>
       <button id="button-a">Button A</button>
       <button id="button-b">Button B</button>
     </div>
@@ -95,6 +100,9 @@ Then, define event handlers for button-a and button-b, this way:
       },
       "click #button-b": function (e) {
         //button-b click event handler
+      },
+      "change #some-select": function (e) {
+        //some-select change event handler
       }
     }
   });
