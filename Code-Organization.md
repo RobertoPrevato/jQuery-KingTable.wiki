@@ -5,4 +5,4 @@ The KingTable source code is organized this way:
 * the default connector that I wrote is using jQuery and Lodash (jquery.kingtable.lodash.js)
 * it is possible to write other kind of "connectors", for example to utilize [Knockout](http://knockoutjs.com/) to build the DOM
 
-I wrote the code independent from opinionated libraries, like Angular, Backbone and Knockout, and this is _intentional_. The first version I wrote dependend upon Backbone, and I regretted this. When I write code, I want it to be as reusable as possible, and depending upon those libraries that bring ideological concern, is an enemy of reusability.
+I wrote the code independent from opinionated libraries, like Angular, Backbone and Knockout, and this is _intentional_. The first version I wrote dependend upon Backbone, and I regretted this. When I write code, I want it to be as reusable as possible, and depending upon those libraries that bring ideological concerns, is an enemy of reusability.
