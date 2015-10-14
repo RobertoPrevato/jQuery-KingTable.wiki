@@ -1,5 +1,5 @@
 The KingTable source code is organized this way:
-* the source code is organized in [R.js](https://github.com/RobertoPrevato/R.js) modules;
+* in [R.js](https://github.com/RobertoPrevato/R.js) modules;
 * the core logic is contained in the file kingtable-core.js, which depends mainly on [Lodash](https://lodash.com/);
 * the core logic is abstracted from DOM manipulation; therefore it needs to be coupled with something that takes care of DOM manipulation; I called this something "connector"; since it works as a bridge between the business logic and the DOM
 * the default connector that the widget offers is using jQuery and Lodash (jquery.kingtable.lodash.js)
