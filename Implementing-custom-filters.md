@@ -4,6 +4,7 @@ This documentation explains how to implement custom filters view, using the prov
 The file *custom-filters.html*, included in the source code, contains a working example of custom filters view. Please notice that:
 * it implements _only_ the client side code; (the actual server side filtering is not implemented)
 * the objective of this example is only to show how the front end can be implemented using the plugin 
+* it doesn't implement form validation (soon I will create an example integrated with my [jQuery-DataEntry](https://github.com/RobertoPrevato/jQuery-DataEntry) plugin)
 
 As explained in other parts of the documentation; in order to see the example, is necessary to use a web server. Since the web server needs to implement certain methods, which are called by the client code using AJAX; it is recommended to use the provided [Flask](http://flask.pocoo.org/) development server.
 
