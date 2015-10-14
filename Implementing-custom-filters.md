@@ -49,3 +49,27 @@ Then, it is necessary to use it:
     filtersView: "custom-filters"// <--- this tells the KingTable to build a filters view
   });
 ```
+
+## What the widget is doing internally
+When defining a custom filters view, by default, the KingTable widget is performing automatically many operations, that are useful in most scenarios:
+
+1. automatical binding between the view and the model: it reads automatically values from: input, select, textarea elements; supporting checkboxes and radios.
+2. automatical binding between the filters and the page query string: useful for usability, since the url  of the page describes the content which is displayed due to filters
+3. creation of the view and of an "Advanced Filters" button, to toggle the filters view
+4. if the template includes a button with class "btn-clear-filters"; it works automatically as a "clear filters" button
+5. custom filters are automatically sent to the server side, when fetching collections
+6. shots to the server side, to refresh the collection, happen automatically as the user types into the fields, changes the selected item of select elements; clicks on checkboxes or radios
+
+**Nota Bene:**
+To work this way, though, the KingTable expects the form elements to have a "name" defined. This is standard html, and a old-school standard. The filters information sent to the server side contains these names, associated with the values.
+
+## How the custom filters view can be defined
+The KingTable widget offers few methods to obtain the custom filters HTML. Given the "filtersView" option, it may represent:
+1. the id of an element that contains the html template (normally, a script type="text/html" element)
+2. the name of a property, inside $.KingTable.Templates object, whose value is html
+3. an actual HTML
+4. overriding the base function **getCustomFiltersView**
+
+## Limitations of the widget
+Like most things, the KingTable is not perfect. Its quality of being independent from other libraries, comes to the price that, to built HTML and define events handlers; it is necessary to work "low level". For example, currently the base code doesn't offer the opportunity to handle the custom view using the Knockout or the Angular view engines.
+That being said, the KingTable offers methods to define event handlers that are adopted from Backbone library, and are quite well organized.
