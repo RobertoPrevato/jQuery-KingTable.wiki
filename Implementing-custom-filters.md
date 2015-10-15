@@ -10,7 +10,8 @@ As explained in other parts of the documentation; in order to see the example, i
 
 ![custom-filters.html](http://ugrose.com/content/demos/kingtable/images/custom-filters.png)
 ## Code example
-This example shows how to implement a custom filters page:
+This example shows how to implement a custom filters page.
+
 First, it is necessary to define an html template that will be used by the Lodash.template function; for example:
 ```html
   <script id="custom-filters" type="text/html">
