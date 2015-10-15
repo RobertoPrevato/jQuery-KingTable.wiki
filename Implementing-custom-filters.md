@@ -73,5 +73,87 @@ The KingTable widget offers few methods to obtain the custom filters HTML. Given
 * an actual HTML
 * overriding the base function **getCustomFiltersView**
 
+## Client side filtering
+The KingTable provides methods that allow to implement rapidly client side filtering. Please notice that client side filtering makes sense only when server side pagination is **not** required, therefore only for relatively small collections (ref. [working modes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes)).
+This example shows how to implement filters for a fixed table, using JavaScript:
+```js
+$("#content").kingtable({
+    id: "colors-table",
+    data: COLORS,
+    filtersView: "custom-filters",//can be the id of an element;
+    filters: {
+      "red-to": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val >= parseInt(obj.red);
+      },
+      "red-from": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val <= parseInt(obj.red);
+      },
+      "blue-to": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val >= parseInt(obj.blue);
+      },
+      "blue-from": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val <= parseInt(obj.blue);
+      },
+      "green-to": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val >= parseInt(obj.green);
+      },
+      "green-from": function (filter, obj) {
+        var val = parseInt(filter.value);
+        if (isNaN(val)) return true;
+          //invalid value
+        return val <= parseInt(obj.green);
+      },
+      "dominance": function (filter, obj) {
+        var val = filter.value,
+          red = parseInt(obj.red),
+          green = parseInt(obj.green),
+          blue = parseInt(obj.blue),
+          max = Math.max(red, green, blue);
+        switch (val) {
+          case "red":
+            return red === max;
+          case "green":
+            return green === max;
+          case "blue":
+            return blue === max;
+        }
+        return true;
+      }
+    },
+    orderBy: "name",
+    sortOrder: "asc",
+    columns: {
+      name: "Name",
+      color: {
+        displayName: "Color",
+        template: "<span class=\"ui-color\" style=\"background-color:{{color}}\"></span>{%print($highlight(color))%}"
+      },
+      red: "Red",
+      green: "Green",
+      blue: "Blue",
+      hue: "Hue",
+      hslLight: "Light (HSL)",
+      hslSaturation: "Saturation (HSL)",
+      hsvSaturation: "Saturation (HSV)",
+      hsvValue: "Value (HSV)"
+    }
+  });
+```
+
 ## Other information
 Please refer to [implementing custom handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters), to know how custom event handlers can be implemented when using a custom filters view.
