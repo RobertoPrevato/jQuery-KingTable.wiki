@@ -33,3 +33,4 @@ When receiving an AJAX response, it expects the following structure, if results 
 }
 ```
 If, instead, a collection is meant to be small and to not grow over time and doesn't require server side pagination, then the server may return an array of items.
+Please refer to the [working modes page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes), for more information about the KingTable working modes.
