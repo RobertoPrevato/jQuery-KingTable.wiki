@@ -35,3 +35,24 @@ Then, define event handlers for button-a and button-b, this way:
     }
   });
 ```
+
+Another possible notation, like in Backbone library, is:
+```js
+  $("#content").kingtable({
+    url: "...",
+    events: {
+      "click #button-a": "firstFunction",
+      "click #button-b": "secondFunction",
+      "change #some-select": "thirdFunction"
+    },
+    firstFunction: function (e) {
+    
+    },
+    secondFunction: function (e) {
+    
+    },
+    thirdFunction: function (e) {
+    
+    }
+  });
+```
