@@ -3,6 +3,7 @@
 * How to [integrate with your project](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-integrate-with-your-project)
 * List of available [options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options), including events and callback methods.
 * KingTable [working modes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes).
+* [About usability](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/About-usability)
 * How to [override base functions](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Override-base-functions).
 * How to [implement custom filters](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters).
 
