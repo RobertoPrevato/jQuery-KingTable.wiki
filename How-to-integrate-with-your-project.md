@@ -9,3 +9,26 @@ It is also necessary to download the Open Iconic fonts and the .css code: once a
 * [R.js](https://github.com/RobertoPrevato/R.js)
 * [OPEN iconic](https://useiconic.com/open/)
 * A function to implement client side localization: like the provided _i.js_
+
+### How to integrate with server side code
+The KingTable logic defines an interface, in order to offer pagination and search out of the box.
+When performing AJAX calls to fetch data that requires server side pagination (and therefore, server side sorting and searching),
+it sends the following information:
+```js
+{
+  fixed: [boolean],   // whether the table requires server side pagination or not
+  page: [number],     // page number
+  size: [number],     // results per page
+  orderBy: [string],  // name of the property to use for sorting
+  sortOrder: [string],// asc or desc
+  search: [string],   // text search
+  timestamp: [number] // the timestamp of the first time the table was rendered: useful for fast growing collections
+}
+```
+When receiving an AJAX response, it expects the following structure:
+```js
+{
+  subset: [array],// array of items that respect the given filters
+  total: [number] // the total count of items that respect the given filters: for example 13000
+}
+```
