@@ -155,5 +155,5 @@ $("#content").kingtable({
   });
 ```
 
-## Other information
+## Other informations
 Please refer to [implementing custom handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters), to know how custom event handlers can be implemented when using a custom filters view.
