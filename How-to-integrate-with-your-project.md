@@ -25,10 +25,11 @@ it sends the following information:
   timestamp: [number] // the timestamp of the first time the table was rendered: useful for fast growing collections
 }
 ```
-When receiving an AJAX response, it expects the following structure:
+When receiving an AJAX response, it expects the following structure, if results are paginated server side:
 ```js
 {
   subset: [array],// array of items that respect the given filters
   total: [number] // the total count of items that respect the given filters: for example 13000
 }
 ```
+If, instead, a collection is meant to be small and to not grow over time and doesn't require server side pagination, then the server may return an array of items.
