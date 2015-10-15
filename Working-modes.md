@@ -30,7 +30,7 @@ var table = new $.KingTable({
   url: "/api/profiles"
 });
 ```
-When receiving an AJAX response, a normal table expects to receive the following structure:
+When receiving an AJAX response, it expects the following structure, if results are paginated server side:
 ```js
 {
   subset: [array],// array of items that respect the given filters
