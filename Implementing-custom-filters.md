@@ -47,8 +47,8 @@ Then, it is necessary to use it:
 ```js
   //add reference to window, just for debugging purpose
   $("#content").kingtable({
-    id: "...",
-    url: "...",
+    id: "colors-table",
+    url: "/api/colors",
     filtersView: "custom-filters"// <--- this tells the KingTable to build a filters view
   });
 ```
