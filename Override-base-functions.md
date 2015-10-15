@@ -3,6 +3,7 @@ The KingTable widget offers two ways to override base functions:
 * pass a second parameter inside the constructor: it will be used to extend the instance
 
 ## Using the extend function
+The KingTable adopts the **extend** function of Backbone library.
 This example shows how to use the extend function, to define a custom type of KingTable:
 ```js
 var SpecificTable = $.KingTable.extend({
