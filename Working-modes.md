@@ -17,7 +17,8 @@ var table = new $.KingTable({
 });
 //or... code the server side to return an array of items
 var table = new $.KingTable({
-  url: "/api/categories"
+  url: "/api/categories",
+  fixed: true
 });
 ```
 Fixed tables perform search and pagination on the client side. This is not a decision of the plugin, but a necessity given by the task itself:
