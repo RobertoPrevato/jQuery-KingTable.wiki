@@ -20,7 +20,7 @@ var table = new $.KingTable({
   url: "/api/categories"
 });
 ```
-Fixed tables perform search and pagination on the client side.
+Fixed tables perform search and pagination on the client side, and the widget offers out of the box: search functionalities, and a structure to define filtering functions. 
 
 ### Normal mode
 A normal table is one displaying a collection that requires server side pagination, since it is meant to grow over time.
