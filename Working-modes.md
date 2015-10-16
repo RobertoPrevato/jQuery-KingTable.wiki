@@ -25,7 +25,7 @@ Fixed tables perform search and pagination on the client side. This is not a dec
 * the purpose of server side pagination is to deal with collections that are too big, to be sent from server to client
 * when paginating, the page number depends upon the total amount of possible results (given the filters) and upon the order (e.g. order by "something")
 * therefore, when paginating server side, sorting and filtering must happen server side, too
-* on the other hand, when paginating client side (because some collections allow it), filtering and ordering must happen on the client side, in order to offer the best user experience
+* on the other hand, when paginating client side (because some collections allow it), filtering and ordering must happen on the client side, in order to benefit from absence of ajax calls and to offer the best user experience
 
 The KingTable widget offers out of the box sort and search functionalities, and a structure to define filtering functions. Please refer to [implementing custom filters page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters), for information about how to implement filtering functions on the client side.
 
