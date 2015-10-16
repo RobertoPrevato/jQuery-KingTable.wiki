@@ -1,7 +1,7 @@
 This documentation explains how to implement custom filters view, using the provided jquery.kingtable-lodash.js plugin.
 
 ## Demo
-A live demo of custom filters is [available here](http://ugrose.com/content/demos/kingtable/complex-filters.html). In this demo, since the table is fixed (i.e. doesn't require ajax calls and server side pagination), filtering is implemented on the client side; therefore this demo is also useful to demonstrate how filters can be implemented using the KingTable widget.
+A live demo with custom filters is [available here](http://ugrose.com/content/demos/kingtable/complex-filters.html). In this demo, since the table is fixed (i.e. doesn't require ajax calls and server side pagination), filtering is implemented on the client side; therefore this demo is also useful to demonstrate how filters can be implemented using the KingTable widget.
 
 ## Example included in the source code
 The file *custom-filters.html*, included in the source code, contains a working example of custom filters view. Please notice that:
