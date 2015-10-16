@@ -194,6 +194,7 @@ Where the filtering view contains input elements with matching **name** properti
     </dd>
   </dl>
 ```
+The KingTable widget internally makes use of the Lodash **[filter](https://lodash.com/docs#filter)** function, to apply filters to collections.
 
 ## Other informations
 Please refer to [implementing custom handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters), to know how custom event handlers can be implemented when using a custom filters view.
