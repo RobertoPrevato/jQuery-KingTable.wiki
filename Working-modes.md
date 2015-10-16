@@ -26,7 +26,7 @@ Fixed tables perform search and pagination on the client side. This is not a dec
 * therefore, when paginating server side, sorting and filtering must happen server side, too
 * on the other hand, when paginating client side (because some collections allow it), filtering and ordering must happen on the client side, in order to offer the best user experience
 
-The KingTable widget offers out of the box sort and search functionalities, and a structure to define filtering functions.
+The KingTable widget offers out of the box sort and search functionalities, and a structure to define filtering functions. Please refer to [implementing custom filters page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters), for information about how to implement filtering functions on the client side.
 
 ### Normal mode
 A normal table is one displaying a collection that requires server side pagination, since it is meant to grow over time.
