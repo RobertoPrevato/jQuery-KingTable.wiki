@@ -20,7 +20,13 @@ var table = new $.KingTable({
   url: "/api/categories"
 });
 ```
-Fixed tables perform search and pagination on the client side, and the widget offers out of the box: search functionalities, and a structure to define filtering functions. 
+Fixed tables perform search and pagination on the client side. This is not a decision of the plugin, but a necessity given by the task itself:
+* the purpose of server side pagination is to deal with portions of information, because whole collections would be too big, to deal with
+* when paginating, the page number depends upon the total amount of possible results (given the filters) and upon the order (e.g. order by "something")
+* therefore, when paginating server side, sorting and filtering must happen server side, too
+* on the other hand, when paginating client side (because some collections allow it), filtering and ordering must happen on the client side, in order to offer the best user experience
+
+The KingTable widget offers out of the box sort and search functionalities, and a structure to define filtering functions.
 
 ### Normal mode
 A normal table is one displaying a collection that requires server side pagination, since it is meant to grow over time.
