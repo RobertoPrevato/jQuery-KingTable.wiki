@@ -79,7 +79,7 @@ This example shows how to implement filters for a fixed table, using JavaScript:
 ```js
 $("#content").kingtable({
     id: "colors-table",
-    data: COLORS,
+    data: [{...}, {...}, {...}, ...],
     filtersView: "custom-filters",//can be the id of an element;
     filters: {
       "red-to": function (filter, obj) {
@@ -153,6 +153,44 @@ $("#content").kingtable({
       hsvValue: "Value (HSV)"
     }
   });
+```
+
+Where the filtering view, contains input elements with matching **name** properties:
+```html
+  <dl>
+    <dt>
+      <label for="red-from">Red range</label>
+    </dt>
+    <dd>
+      <input id="red-from" type="text" name="red-from" />
+      <input type="text" name="red-to" />
+    </dd>
+    <dt>
+      <label for="green-from">Green range</label>
+    </dt>
+    <dd>
+      <input id="green-from" type="text" name="green-from" />
+      <input type="text" name="green-to" />
+    </dd>
+    <dt>
+      <label for="blue-from">Blue range</label>
+    </dt>
+    <dd>
+      <input id="blue-from" type="text" name="blue-from" />
+      <input type="text" name="blue-to" />
+    </dd>
+    <dt>
+      <label>Dominance</label>
+    </dt>
+    <dd>
+      <label for="red-dominance">Red</label>
+      <input id="red-dominance" type="radio" name="dominance" value="red" />
+      <label for="green-dominance">Green</label>
+      <input id="green-dominance" type="radio" name="dominance" value="green" />
+      <label for="blue-dominance">Blue</label>
+      <input id="blue-dominance" type="radio" name="dominance" value="blue" />
+    </dd>
+  </dl>
 ```
 
 ## Other informations
