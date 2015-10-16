@@ -82,6 +82,8 @@ $("#content").kingtable({
     data: [{...}, {...}, {...}, ...],
     filtersView: "custom-filters",//can be the id of an element;
     filters: {
+      //NB: the keys of filters object must match the name property of input elements
+      //that are defined in the filters view
       "red-to": function (filter, obj) {
         var val = parseInt(filter.value);
         if (isNaN(val)) return true;
@@ -155,7 +157,7 @@ $("#content").kingtable({
   });
 ```
 
-Where the filtering view, contains input elements with matching **name** properties:
+Where the filtering view contains input elements with matching **name** properties:
 ```html
   <dl>
     <dt>
