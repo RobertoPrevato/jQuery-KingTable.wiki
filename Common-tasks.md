@@ -24,8 +24,8 @@ $("#table-container").kingtable({
 });
 ```
 
-## How to make the height of the table fixed
-To make the height of the table fixed, apply a style to its wrapper (_king-table-container_):
+## How to make the height of the table body fixed
+To make the height of the table body fixed, apply a style to its wrapper (_king-table-container_):
 ```css
 .king-table-container {
   overflow-x: hidden;
