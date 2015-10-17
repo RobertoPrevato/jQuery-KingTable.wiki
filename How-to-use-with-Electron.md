@@ -1,4 +1,4 @@
-The KingTable widget can be used in [Electron](http://electron.atom.io/) and NodeJs without problems. Its modules are defined using R.js; therefore even if they don't contain **module.exports**, they can be used, by simply making the R command globally available, together with jQuery, Lodash and the tool for localization (localization can be skipped).
+The KingTable widget can be used in [Electron](http://electron.atom.io/) without problems. Its modules are defined using R.js; therefore even if they don't contain **module.exports**, they can be used, by simply making the R command globally available, together with jQuery, Lodash and the tool for localization (localization can be skipped).
 ```html
   <script>
     (function () {
