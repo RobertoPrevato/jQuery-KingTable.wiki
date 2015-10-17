@@ -8,6 +8,7 @@
 * How to [override base functions](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Override-base-functions).
 * How to [implement custom filters](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters).
 * How to [implement custom event handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-event-handlers).
+* How to [use with Electron](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Using-with-Electron).
 
 ## Source code and repository information
 * About [code organization](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Code-Organization).
