@@ -4,7 +4,7 @@ Currently the KingTable supports these two libraries:
 * [I.js](https://github.com/RobertoPrevato/I.js)
 * [i18n-js](https://github.com/fnando/i18n-js)
 
-The first should be used only if advanced features like parsing of dates, support for currencies, etc., are not needed in other parts of the application. The second should be used if advanced localization features are required in other parts of the application.
+The first should be used only if advanced features like parsing of dates, support for currencies, etc., **are not needed** in other parts of the application. The second should be used if advanced localization features are required in other parts of the application.
 
 The KingTable widget itself only requires support for **scoped translations** (see examples below).
 
