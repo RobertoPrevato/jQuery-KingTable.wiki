@@ -14,4 +14,5 @@ The KingTable widget can be used in [Electron](http://electron.atom.io/) and Nod
     <script src="scripts/libs/plugins/jquery.kingtable.js"></script>
 ```
 As a side note, I am well aware that the default, recognized way to define modules in NodeJs is to use _require_ and _module.exports_; and about the existence of _browserify_; but I personally prefer to define modules without having to worry about module.exports and the diffences between browser handling of scripts, and NodeJs.
+
 R.js allows to define modules without polluting the global namespace with undesired global variables; but must be globally available itself.
