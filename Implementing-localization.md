@@ -1,4 +1,4 @@
-The KingTable widget requires an utility to implement client side localization, which is used to display proper names of buttons (_refresh, page number, results per page, etc._).
+The KingTable widget requires an utility to implement client side localization, which, for example, is used to display proper names of buttons (_refresh, page number, results per page, etc._).
 
 Currently the KingTable supports these two libraries:
 * [I.js](https://github.com/RobertoPrevato/I.js)
