@@ -28,3 +28,6 @@ $("#table-container").kingtable({
   }
 });
 ```
+
+## Keyboard navigation
+Being primarily designed for administrative tables; the KingTable widget is focused mainly on desktop clients. Therefore, the widget is designed to be navigable with keyboard: using TAB button to navigate through buttons, and by default allows to change page by clicking left and right arrow, or also A and D keys.
