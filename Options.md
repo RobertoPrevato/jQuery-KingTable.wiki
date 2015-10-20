@@ -82,6 +82,8 @@ Allows to define additional tools; that are added to the table tools menu. This 
   }
 ```
 * type: function
+![Preview](http://ugrose.com/content/demos/kingtable/images/tools.gif)
+
 ### rowCount
 Whether to display the row number or not.
 * type: boolean
