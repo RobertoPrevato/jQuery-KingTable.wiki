@@ -71,6 +71,43 @@ This example shows how to implement sub menus:
     ];
   }
 ```
+
 ![Submenus](http://ugrose.com/content/demos/kingtable/images/submenus.png)
 
-Currently, the KingTable widget supports these kinds of 
+Currently, the KingTable widget supports these kinds of menu items:
+```js
+  // generates a span with tabindex=0 (keyboard navigable)
+  {
+    name: "Display name"
+  },
+
+  // generates an anchor tag:
+  {
+    href: "/href/",
+    name: "Display name"
+  },
+
+  // generates a label and a checkbox:
+  {
+    name: "Display name",
+    checked: true,
+    type: "checkbox",
+    attr: { // any attribute to add to the generated html
+      "name": "input-attribute",  // input attribute
+      "class": "visibility-check"
+    }
+  },
+
+  // generates a label and a radio:
+  {
+    name: "Display name",
+    checked: true,
+    type: "radio",
+    value: "some-value", // this is the radio value; and is required
+    attr: { // any attribute to add to the generated html
+      "name": "input-attribute",  // input attribute
+      "class": "visibility-check"
+    }
+  },
+
+```
