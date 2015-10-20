@@ -52,6 +52,36 @@ The default column schema to use as a base for each column.
   },
 ```
 
+### tools
+Allows to define additional tools; that are added to the table tools menu. This example shows how to add export menu:
+```js
+  tools: function () {
+    var self = this;
+    return [
+      {
+        name: "Export",
+        menu: {
+          id: "export-menu",
+          items: [
+            {
+              href: "/api/colors/export/csv",
+              name: "Csv"
+            },
+            {
+              href: "/api/colors/export/excel",
+              name: "Excel"
+            },
+            {
+              href: "/api/colors/export/json",
+              name: "Json"
+            }
+          ]
+        }
+      }
+    ];
+  }
+```
+* type: function
 ### rowCount
 Whether to display the row number or not.
 * type: boolean
