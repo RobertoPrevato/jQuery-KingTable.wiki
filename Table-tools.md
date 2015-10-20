@@ -109,5 +109,47 @@ Currently, the KingTable widget supports these kinds of menu items:
       "class": "visibility-check"
     }
   },
-
 ```
+
+## How to implement event handlers on menu items
+Adding logic for custom tools is simple. This example shows how to define a custom menu with event handlers:
+
+```js
+  // menu definition
+  tools: function () {
+    var self = this;
+    return [
+      {
+        name: "Extra menu",
+        menu: {
+          id: "extra-menu",
+          items: [
+            {
+              name: "Say A",
+              attr: {
+                "css": "something-a"
+              }
+            },
+            {
+              name: "Say B",
+              attr: {
+                "css": "something-b"
+              }
+            }
+          ]
+        }
+      }
+    ];
+  },
+  //events definition
+  events: {
+    "click .something-a": function (e) {
+      alert("A");
+    },
+    "click .something-b": function (e) {
+      alert("B");
+    }
+  }
+```
+
+For information about the event handlers, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-event-handlers).
