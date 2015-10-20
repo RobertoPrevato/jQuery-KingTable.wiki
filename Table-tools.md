@@ -1,4 +1,5 @@
 The KingTable widget allows to implement custom tools easily. Using the tools option, is possible to define new menus that will be displayed in the menu under the cog icon.
+
 ![Preview](http://ugrose.com/content/demos/kingtable/images/tools.gif)
 
 This example shows how to add an export menu:
