@@ -5,7 +5,7 @@
 * List of available [options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options), including events and callback methods.
 * [About usability](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/About-usability).
 * How to [implement localization](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-localization).
-* [Table tools](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
+* How to [implement custom table tools](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * [Common tasks](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Common-tasks).
 * How to [override base functions](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Override-base-functions).
 * How to [implement custom filters](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters).
