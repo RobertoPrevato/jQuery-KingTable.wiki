@@ -54,6 +54,7 @@ The default column schema to use as a base for each column.
 
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-add-tools).
+* type: function
 
 ### rowCount
 Whether to display the row number or not.
