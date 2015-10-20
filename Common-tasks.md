@@ -27,3 +27,5 @@ To make the height of the table body fixed, apply a style to its wrapper (_king-
   height: 300px;    /* replace this line with the desired height */
 }
 ```
+
+![Flat white](http://ugrose.com/content/demos/kingtable/images/demo.gif)
