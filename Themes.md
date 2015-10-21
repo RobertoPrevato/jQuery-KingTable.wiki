@@ -1,4 +1,3 @@
-## Themes
 The jQuery-KingTable includes different themes, included in the provided **kingtable.css** file:
 ![Themes](http://ugrose.com/content/demos/kingtable/images/themes.gif)
 
