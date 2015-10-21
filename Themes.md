@@ -13,6 +13,7 @@ The classes for the default themes are:
 * theme-bronze
 * theme-ultramarine
 
+
 ```html
     <label for="theme">Theme</label>
     <select id="theme">
