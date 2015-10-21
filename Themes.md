@@ -13,6 +13,7 @@ The classes for the default themes are:
 * theme-ultramarine
 
 
+The following html shows the select element used in the live demo, to switch theme. On its change event, a function adds the selected value as class to the document body.
 ```html
     <label for="theme">Theme</label>
     <select id="theme">
