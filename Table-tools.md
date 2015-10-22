@@ -5,7 +5,6 @@ The KingTable widget allows to implement custom tools easily. Using the tools op
 This example shows how to add an export menu:
 ```js
   tools: function () {
-    var self = this;
     return [
       {
         name: "Export",
