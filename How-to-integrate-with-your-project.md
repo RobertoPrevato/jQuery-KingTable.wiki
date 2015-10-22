@@ -4,7 +4,7 @@ In order to use the jQuery-KingTable plugin, there are two options:
 It is also necessary to download the Open Iconic fonts and the .css code: once again it is possible to use the .less source code; or download only the compiled .css.
 
 ## Dependencies
-* [jQuery](https://jquery.com/)
+* [jQuery](https://jquery.com/), **or** [zepto](http://zeptojs.com/)
 * [Lodash](https://lodash.com/)
 * [R.js](https://github.com/RobertoPrevato/R.js)
 * [OPEN iconic](https://useiconic.com/open/)
