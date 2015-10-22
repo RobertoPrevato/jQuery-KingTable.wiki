@@ -10,6 +10,16 @@ It is also necessary to download the Open Iconic fonts and the .css code: once a
 * [OPEN iconic](https://useiconic.com/open/)
 * A function to implement client side localization: like the provided _i.js_
 
+## Zepto support
+Despite being designed primarily as a jQuery plugin, the KingTable widget supports [zepto.js](http://zeptojs.com/).
+In order to use it with zepto, the callbacks, deferred and selector plugins are required.
+```html
+  <script src="scripts/libs/zepto.js"></script>
+  <script src="scripts/libs/zepto.callbacks.js"></script>
+  <script src="scripts/libs/zepto.deferred.js"></script>
+  <script src="scripts/libs/zepto.selector.js"></script>
+```
+
 ### How to integrate with server side code
 The KingTable logic defines an interface, in order to offer pagination and search out of the box.
 When performing AJAX calls to fetch data that requires server side pagination (and therefore, server side sorting and searching),
@@ -34,13 +44,3 @@ When receiving an AJAX response, it expects the following structure, if results 
 ```
 If, instead, a collection is meant to be small and to not grow over time and doesn't require server side pagination, then the server may return an array of items.
 Please refer to the [working modes page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes), for more information about the KingTable working modes.
-
-## Zepto support
-Despite being designed primarily as a jQuery plugin, the KingTable widget supports [zepto.js](http://zeptojs.com/).
-In order to use it with zepto, the callbacks, deferred and selector plugins are required.
-```html
-  <script src="scripts/libs/zepto.js"></script>
-  <script src="scripts/libs/zepto.callbacks.js"></script>
-  <script src="scripts/libs/zepto.deferred.js"></script>
-  <script src="scripts/libs/zepto.selector.js"></script>
-```
