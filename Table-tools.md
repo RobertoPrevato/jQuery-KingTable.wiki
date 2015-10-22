@@ -2,26 +2,26 @@ The KingTable widget allows to implement custom tools easily. Using the tools op
 
 ![Tools](http://ugrose.com/content/demos/kingtable/images/tools.gif)
 
-This example shows how to add an export menu:
+This example shows how to add an additional menu:
 ```js
   tools: function () {
     return [
       {
-        name: "Export",
+        name: "Links",
         menu: {
-          id: "export-menu",
+          id: "links-menu",
           items: [
             {
-              href: "/api/colors/export/csv",
-              name: "Csv"
+              href: "/url/one",
+              name: "Lorem ipsum"
             },
             {
-              href: "/api/colors/export/excel",
-              name: "Excel"
+              href: "/url/two",
+              name: "Dolor sit amet"
             },
             {
-              href: "/api/colors/export/json",
-              name: "Json"
+              href: "/url/three",
+              name: "Consectetur"
             }
           ]
         }
