@@ -52,6 +52,12 @@ The default column schema to use as a base for each column.
   },
 ```
 
+### collectionName
+Allows to specify the name of the collection, that is used by the export feature when generating files dynamically.
+
+### entityName
+Allows to specify the name of the item object; that is used by the export feature when exporting to xml.
+
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * type: function
