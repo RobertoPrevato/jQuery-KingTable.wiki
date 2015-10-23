@@ -62,7 +62,8 @@ This example shows how to add a new, custom export format:
     format: ".foo",
     type: "text/foo",    // mime type
     handler: function (rows) {
-      //this handler function is called, must return the contents 
+      //this function is called in the context of the kingtable, 
+      //and must return the contents 
       return "foo";
     }
   }].concat($.KingTable.prototype.defaults.exportFormats)
