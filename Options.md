@@ -82,6 +82,31 @@ Allows to specify the name of the collection, that is used by the export feature
 Allows to specify the name of the item object; that is used by the export feature when exporting to xml.
 * type: string
 
+### entityUseProperties
+Allows to specify that properties should be used, instead of elements, to serialize values into xml.
+For example:
+```xml
+  <!-- if entityUseProperties == true -->
+  <color name="Absolute Zero" 
+    color="#0048BA" red="0%" green="28%" blue="73%" hue="217°" hsllight="37%" hslsaturation="100%"
+    hsvsaturation="100%" hsvvalue="73%">
+  </color>
+
+  <!-- if !entityUseProperties -->
+  <item>
+    <name>Absolute Zero</name>
+    <color>#0048BA</color>
+    <red>0%</red>
+    <green>28%</green>
+    <blue>73%</blue>
+    <hue>217°</hue>
+    <hsllight>37%</hsllight>
+    <hsvsaturation>100%</hsvsaturation>
+    <hslsaturation>100%</hslsaturation>
+    <hsvvalue>73%</hsvvalue>
+  </item>
+```
+
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * type: function
