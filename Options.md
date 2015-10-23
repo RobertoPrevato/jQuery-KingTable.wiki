@@ -106,6 +106,8 @@ For example:
     <hsvvalue>73%</hsvvalue>
   </item>
 ```
+* type: boolean
+* default: undefined
 
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
