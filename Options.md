@@ -52,6 +52,27 @@ The default column schema to use as a base for each column.
   },
 ```
 
+### exportFormats
+Allows to specify the client side export formats. 
+This example shows how to add a new, custom export format:
+```js
+  //parameter to kingtable constructor:
+  exportFormats: [{
+  name: "Display name",
+  format: ".foo",
+  type: "text/foo",    // mime type
+  handler: function (rows) {
+    //this handler function is called, must return the contents 
+    return "foo";
+  }
+}].concat($.KingTable.prototype.defaults.exportFormats)
+```
+
+This example shows how to disable client side export formats:
+```js
+  exportFormats: null
+```
+
 ### collectionName
 Allows to specify the name of the collection, that is used by the export feature when generating files dynamically.
 * type: string
