@@ -88,7 +88,9 @@ For example:
 ```xml
   <!-- if entityUseProperties == true -->
   <color name="Absolute Zero" 
-    color="#0048BA" red="0%" green="28%" blue="73%" hue="217°" hsllight="37%" hslsaturation="100%"
+    color="#0048BA" 
+    red="0%" green="28%" blue="73%" 
+    hue="217°" hsllight="37%" hslsaturation="100%"
     hsvsaturation="100%" hsvvalue="73%">
   </color>
 
