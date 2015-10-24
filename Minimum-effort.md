@@ -25,3 +25,5 @@ $("#content").kingtable({
 ```
 
 Notice how for the most part, this information simply consists of the display names of the columns. The built table offers pagination controls, search field; then a menu to hide/reorder the columns; a menu to export the displayed results in csv, json and xml formats.
+
+And this is not everything: for collections that don't require server side pagination ((fixed tables)[https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes]), the KingTable widget takes care also of the client side pagination and search functionality, without any input from the programmer.
