@@ -1,4 +1,4 @@
-The KingTable widget includes different themes, available in the **.css** files inside the **dist** folder:
+The KingTable widget includes different themes, available in the **.css** files inside the repository **dist** folder:
 ![Themes](http://ugrose.com/content/demos/kingtable/images/themes.gif)
 
 The file **kingtable.css** contains all themes; but it is recommended to optimize your solution, by using the file: **kingtable.core.css** that includes only the basic "flatwhite" theme; and eventually include the specific .css files of the desired themes.
