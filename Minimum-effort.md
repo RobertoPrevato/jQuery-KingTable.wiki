@@ -4,7 +4,6 @@ For example, in order to obtain the table shown in the examples and in the demo,
 
 ```js
 $("#content").kingtable({
-  id: "colors-table",
   url: "/api/colors",
   columns: {
     name: "Name",
