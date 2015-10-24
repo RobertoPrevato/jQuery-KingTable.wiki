@@ -1,6 +1,6 @@
 One of the main objectives of the KingTable widget, is to allow the implementation of administrative tables with the minimum amount of effort from the developer; especially on the client side.
 
-For example, in order to obtain the table shown in the examples and in the demo, this is the amount of client code which is needed (for the most part, the display names of the columns):
+For example, in order to obtain the table shown in the examples and in the demo, this is the amount of client code which is required:
 
 ```js
  $("#content").kingtable({
@@ -23,3 +23,5 @@ For example, in order to obtain the table shown in the examples and in the demo,
   }
 });
 ```
+
+Notice how for the most part, this information simply consists of the display names of the columns. The built table offers pagination controls, search field; then a menu to hide/reorder the columns; a menu to export the displayed results in csv, json and xml formats.
