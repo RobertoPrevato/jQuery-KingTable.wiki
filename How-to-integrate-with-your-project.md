@@ -3,6 +3,8 @@ In order to use the jQuery-KingTable plugin, there are two options:
 * download only the bundled source code (/dist/jquery.kingtable.js); or the minified source (/dist/jquery.kingtable.min.js)
 It is also necessary to download the Open Iconic fonts and the .css code: once again it is possible to use the .less source code; or download only the compiled .css.
 
+When using the **.css** files inside the repository [**dist** folder](https://github.com/RobertoPrevato/jQuery-KingTable/tree/master/dist/styles), the file **kingtable.css** contains all themes; but it is recommended to optimize your solution, by using the file: **kingtable.core.css**, which includes only the basic "flatwhite" theme; and eventually add the specific .css files of the desired themes.
+
 ## Dependencies
 * [jQuery](https://jquery.com/), **or** [zepto](http://zeptojs.com/)
 * [Lodash](https://lodash.com/)
