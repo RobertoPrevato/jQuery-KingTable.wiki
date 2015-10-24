@@ -44,3 +44,68 @@ When receiving an AJAX response, it expects the following structure, if results 
   total: [number] // the total count of items that respect the given filters; excluding the pagination: for example 13000
 }
 ```
+
+## Collection modes
+The KingTable widget supports both **optimized** and **simple** collections.
+
+### Optimized collection
+An optimized collection is an array of arrays, where the first array contains the names of the properties, and all the others contain the object values.
+```js
+[
+  [
+    "red",
+    "hue",
+    "hsvSaturation",
+    "hslSaturation",
+    "hsvValue",
+    "hslLight",
+    "green",
+    "blue",
+    "name",
+    "color"
+  ],
+  [
+    "0%",
+    "217\u00b0",
+    "100%",
+    "100%",
+    "73%",
+    "37%",
+    "28%",
+    "73%",
+    "Absolute Zero",
+    "#0048BA"
+  ],
+  //...
+```
+
+### Simple collection
+A simple collection is an array of objects, with properties and values.
+```js
+[
+  {
+    "color": "#0048BA",
+    "red": "0%",
+    "hue": "217\u00b0",
+    "name": "Absolute Zero",
+    "blue": "73%",
+    "hsvSaturation": "100%",
+    "green": "28%",
+    "hsvValue": "73%",
+    "hslSaturation": "100%",
+    "hslLight": "37%"
+  },
+  {
+    "color": "#B0BF1A",
+    "red": "69%",
+    "hue": "65\u00b0",
+    "name": "Acid green",
+    "blue": "10%",
+    "hsvSaturation": "86%",
+    "green": "75%",
+    "hsvValue": "75%",
+    "hslSaturation": "76%",
+    "hslLight": "43%"
+  },
+  //...
+```
