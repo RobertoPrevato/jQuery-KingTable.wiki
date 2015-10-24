@@ -366,3 +366,8 @@ Or, to change the separator:
     separator: "|"
   }
 ```
+
+## exportHiddenProperties
+Whether to include hidden columns in the export files, or not.
+* type: boolean
+* default: false
