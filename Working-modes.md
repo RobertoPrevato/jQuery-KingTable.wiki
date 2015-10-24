@@ -46,10 +46,8 @@ When receiving an AJAX response, it expects the following structure, if results 
 ```
 
 ## Collection modes
-The KingTable widget supports both **optimized** and **simple** collections.
-
-### Optimized collection
-An optimized collection is an array of arrays, where the first array contains the names of the properties, and all the others contain the object values.
+The KingTable widget supports both **optimized** and **simple** collections, where:
+an optimized collection is an array of arrays, where the first array contains the names of the properties, and all the others contain the object values.
 ```js
 [
   [
@@ -79,7 +77,6 @@ An optimized collection is an array of arrays, where the first array contains th
   //...
 ```
 
-### Simple collection
 A simple collection is an array of objects, with properties and values.
 ```js
 [
