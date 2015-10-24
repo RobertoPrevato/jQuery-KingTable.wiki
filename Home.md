@@ -11,6 +11,7 @@
 * How to [implement custom filters](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-custom-filters).
 * How to [implement custom event handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-event-handlers).
 * How to [use with Electron](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-use-with-Electron).
+* [Themes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Themes)
 
 
 ## Source code and repository information
