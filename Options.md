@@ -52,70 +52,6 @@ The default column schema to use as a base for each column.
   },
 ```
 
-### exportFormats
-Allows to specify the client side export formats. 
-This example shows how to add a new, custom export format:
-```js
-  //parameter to kingtable constructor:
-  exportFormats: [{
-    name: "Display name",
-    format: ".foo",
-    type: "text/foo",    // mime type
-    handler: function (rows) {
-      //this function is called in the context of the kingtable, 
-      //and must return the contents 
-      return "foo";
-    }
-  }].concat($.KingTable.prototype.defaults.exportFormats)
-```
-
-This example shows how to disable client side export formats:
-```js
-  exportFormats: null
-```
-
-### collectionName
-Allows to specify the name of the collection, that is used by the export feature when generating files dynamically.
-* type: string
-
-### entityName
-Allows to specify the name of the item object; that is used by the export feature when exporting to xml.
-* type: string
-
-### entityUseProperties
-Allows to specify that properties should be used, instead of elements, to serialize values into xml.
-For example:
-```xml
-  <!-- if entityUseProperties == true -->
-  <color name="Absolute Zero" 
-    color="#0048BA" 
-    red="0%" green="28%" blue="73%" 
-    hue="217°" hsllight="37%" hslsaturation="100%"
-    hsvsaturation="100%" hsvvalue="73%">
-  </color>
-
-  <!-- if !entityUseProperties -->
-  <item>
-    <name>Absolute Zero</name>
-    <color>#0048BA</color>
-    <red>0%</red>
-    <green>28%</green>
-    <blue>73%</blue>
-    <hue>217°</hue>
-    <hsllight>37%</hsllight>
-    <hsvsaturation>100%</hsvsaturation>
-    <hslsaturation>100%</hslsaturation>
-    <hsvvalue>73%</hsvvalue>
-  </item>
-```
-* type: boolean
-* default: undefined
-
-### prettyXml
-Whether to prettify xml during export, or not (adds indentation).
-* type: boolean
-* default: true
-
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * type: function
@@ -339,4 +275,94 @@ _.extend(KingTable.Schemas.DefaultByType, {
     };
   }
 });
+```
+
+## Client side export options
+### exportFormats
+Allows to specify the client side export formats. 
+This example shows how to add a new, custom export format:
+```js
+  //parameter to kingtable constructor:
+  exportFormats: [{
+    name: "Display name",
+    format: ".foo",
+    type: "text/foo",    // mime type
+    handler: function (rows) {
+      //this function is called in the context of the kingtable, 
+      //and must return the contents 
+      return "foo";
+    }
+  }].concat($.KingTable.prototype.defaults.exportFormats)
+```
+
+This example shows how to disable client side export formats:
+```js
+  exportFormats: null
+```
+
+### collectionName
+Allows to specify the name of the collection, that is used by the export feature when generating files dynamically.
+* type: string
+
+### entityName
+Allows to specify the name of the item object; that is used by the export feature when exporting to xml.
+* type: string
+
+### entityUseProperties
+Allows to specify that properties should be used, instead of elements, to serialize values into xml.
+For example:
+```xml
+  <!-- if entityUseProperties == true -->
+  <color name="Absolute Zero" 
+    color="#0048BA" 
+    red="0%" green="28%" blue="73%" 
+    hue="217°" hsllight="37%" hslsaturation="100%"
+    hsvsaturation="100%" hsvvalue="73%">
+  </color>
+
+  <!-- if !entityUseProperties -->
+  <item>
+    <name>Absolute Zero</name>
+    <color>#0048BA</color>
+    <red>0%</red>
+    <green>28%</green>
+    <blue>73%</blue>
+    <hue>217°</hue>
+    <hsllight>37%</hsllight>
+    <hsvsaturation>100%</hsvsaturation>
+    <hslsaturation>100%</hslsaturation>
+    <hsvvalue>73%</hsvvalue>
+  </item>
+```
+* type: boolean
+* default: undefined
+
+### prettyXml
+Whether to prettify xml during export, or not (adds indentation).
+* type: boolean
+* default: true
+
+### csvOptions
+Options to use during csv serialization.
+* type: object
+* default: {}
+
+For example, since Microsoft Excel works better when specifying the separator, it may be interesting to:
+```js
+  csvOptions: {
+    addSeparatorLine: true // will add the sep:, line at the beginning of file
+  }
+```
+Or even make the setting default:
+```js
+  $.KingTable.prototype.defaults.csvOptions = {
+    addSeparatorLine: true // will add the sep:, line at the beginning of file
+  };
+```
+
+Or, to change the separator:
+```js
+  csvOptions: {
+    separator: "|"
+  }
 ```
