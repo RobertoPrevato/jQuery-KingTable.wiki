@@ -2,6 +2,7 @@
 ## Basic plugin information
 * How to [integrate with your project](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-integrate-with-your-project).
 * [Working modes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes).
+* [Minimum effort objective](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Minimum-effort).
 * List of available [options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options), including events and callback methods.
 * [About usability](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/About-usability).
 * [Common tasks](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Common-tasks).
