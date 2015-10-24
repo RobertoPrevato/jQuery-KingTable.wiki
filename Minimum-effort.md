@@ -3,7 +3,7 @@ One of the main objectives of the KingTable widget, is to allow the implementati
 For example, in order to obtain the table shown in the examples and in the demo, this is the amount of client code which is required:
 
 ```js
- $("#content").kingtable({
+$("#content").kingtable({
   id: "colors-table",
   url: "/api/colors",
   columns: {
