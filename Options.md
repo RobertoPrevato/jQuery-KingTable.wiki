@@ -111,6 +111,11 @@ For example:
 * type: boolean
 * default: undefined
 
+### prettyXml
+Whether to prettify xml during export, or not (adds indentation).
+* type: boolean
+* default: true
+
 ### tools
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * type: function
