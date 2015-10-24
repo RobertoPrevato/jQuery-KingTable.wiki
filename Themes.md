@@ -1,7 +1,7 @@
 The KingTable widget includes different themes, available in the **.css** files inside the repository [**dist** folder](https://github.com/RobertoPrevato/jQuery-KingTable/tree/master/dist/styles):
 ![Themes](http://ugrose.com/content/demos/kingtable/images/themes.gif)
 
-The file **kingtable.css** contains all themes; but it is recommended to optimize your solution, by using the file: **kingtable.core.css** that includes only the basic "flatwhite" theme; and eventually include the specific .css files of the desired themes.
+The file **kingtable.css** contains all themes; but it is recommended to optimize your solution, by using the file: **kingtable.core.css** that includes only the basic "flatwhite" theme; and eventually add the specific .css files of the desired themes.
 
 To apply a theme, simply add a class to any parent element of a container of the KingTable widget.
 The classes for the default themes are:
