@@ -1,5 +1,7 @@
-The KingTable widget offers different themes, included in the provided **kingtable.css** file:
+The KingTable widget includes different themes, available in the **.css** files inside the **dist** folder:
 ![Themes](http://ugrose.com/content/demos/kingtable/images/themes.gif)
+
+The file **kingtable.css** contains all themes; but it is recommended to optimize your solution, by using the file: **kingtable.core.css** that includes only the basic "flatwhite" theme; and eventually include the specific .css files of the desired themes.
 
 To apply a theme, simply add a class to any parent element of a container of the KingTable widget.
 The classes for the default themes are:
@@ -27,5 +29,3 @@ The following html shows the select element used in the live demo, to switch the
       <option value="theme-ultramarine">Ultramarine</option>
     </select>
 ```
-
-Separating the themes in different css files has not being considered of high priority, since the final css file weights just 94kB.
