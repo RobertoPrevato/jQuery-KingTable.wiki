@@ -56,6 +56,20 @@ The default column schema to use as a base for each column.
 Allows to define additional tools; that are added to the table tools menu. For information about this feature, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Table-tools).
 * type: function
 
+### extraViews
+Allows to define additional views (i.e. ways to display the results).
+```js
+  extraViews: [
+    {
+      name: "Squares", // this is the display name of the view type
+      value: "squares",
+      getItemTemplate: function () {
+        return "<li title=\"{{name}}\" style=\"background-color:{{color}}\"></li>";
+      }
+    }
+  ]
+```
+
 ### rowCount
 Whether to display the row number or not.
 * type: boolean
