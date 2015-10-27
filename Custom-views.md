@@ -1,6 +1,6 @@
 The KingTable widget supports custom views; and by default two kinds of view are enabled:
 * table, which generates a _table_ element
-* gallery, which generates a _ul_ element with values wrapped in _span_ elements
+* gallery, which generates a _ul_ element
 
 ![Tools](http://ugrose.com/content/demos/kingtable/images/custom-views.gif)
 
