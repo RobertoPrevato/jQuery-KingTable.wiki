@@ -1,18 +1,50 @@
-The KingTable widget supports custom views; and by default two kinds of view are enabled:
+The KingTable widget supports custom views to display the results; and by default two kinds of view are enabled:
 * table, which generates a _table_ element
 * gallery, which generates a _ul_ element
 
 ![Tools](http://ugrose.com/content/demos/kingtable/images/custom-views.gif)
 
-In order to disable the gallery view, configure the KingTable globally, this way:
+The options that control the available views for an instance of KingTable are: **views**, and **extraViews**. When specifying extraViews, they are added to the list of default views; when specifying views, they override the list of default views.
+
+### How to define custom views
+To define custom views, it is necessary to:
+1. define the base template; which must contain an element with class "king-table-body"
+2. define the function that returns the template for a single item (using the Lodash template engine and the settings used by the KingTable
+3. include the custom view in the instance of KingTable
+
+The base template, can be either defined inside a script element with id = ""
+
+```html
+<script type="text/html" id="king-table-foo">
+  <div class="king-table-body"></div>
+</script>
+```
 
 ```js
-$.KingTable.prototype.defaults.views = [
-  { 
-    name: I.t("voc.Table"), 
-    value: "table" 
-  }
-];
+$.KingTable.Templates["king-table-foo"] = "<div class=\"king-table-body\"></div>";
+```
+
+The function that returns the item template, must be specified inside the object that define the custom view. For example:
+```js
+
+```
+
+### How to disable the gallery view
+In order to disable the gallery view, which is enabled by default, configure the KingTable globally, this way:
+
+```js
+$("#content").kingtable({
+  url: "/api/colors",
+  extraViews: [
+    {
+      name: "Squares",
+      value: "squares",
+      getItemTemplate: function () {
+        return "<li title=\"{{name}}\" style=\"background-color:{{color}}\"></li>";
+      }
+    }
+  ]
+});
 ```
 
 ## How to style the gallery view
