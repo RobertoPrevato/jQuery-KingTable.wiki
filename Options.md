@@ -57,7 +57,7 @@ Allows to define additional tools; that are added to the table tools menu. For i
 * type: function
 
 ### views
-The enabled views to display the results.
+The enabled views to display the results. For detailed information about how to implement custom views, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Custom-views).
 * type: array
 * default: [{ value: "table" }, { value: "gallery" }]
 
@@ -80,7 +80,7 @@ Allows to define additional views (i.e. ways to display the results), to add to 
 //base template for: "squares" view
 $.KingTable.Templates["king-table-squares"] = "<ul class=\"king-table-body squares\"></ul>";
 ```
-
+For detailed information about how to implement custom views, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Custom-views).
 * type: array
 * default: null
 
