@@ -7,6 +7,11 @@ The KingTable widget supports custom views; and by default two kinds of view are
 Since the gallery mode requires some extra css in order to look nice, which depends on the displayed values, it may be desirable to disable it by default. To disable the gallery view, configure the KingTable globally, this way:
 
 ```js
-$.KingTable.prototype.defaults.views = [{name: I.t("voc.Table"), value: "table" }];
+$.KingTable.prototype.defaults.views = [
+  { 
+    name: I.t("voc.Table"), 
+    value: "table" 
+  }
+];
 ```
 
