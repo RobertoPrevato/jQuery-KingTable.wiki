@@ -62,7 +62,7 @@ The enabled views to display the results.
 * default: [{ value: "table" }, { value: "gallery" }]
 
 ### extraViews
-Allows to define additional views (i.e. ways to display the results).
+Allows to define additional views (i.e. ways to display the results), to add to the default ones (views option).
 ```js
   extraViews: [
     {
@@ -74,6 +74,13 @@ Allows to define additional views (i.e. ways to display the results).
     }
   ]
 ```
+**NB**: when defining a custom view, it is necessary to define also the view base template. It must be defined either inside a script element with id = "king-table-viewname"; or inside the $.KingTable.Templates property.
+
+```js
+//base template for: "squares" view
+$.KingTable.Templates["king-table-squares"] = "<ul class=\"king-table-body squares\"></ul>";
+```
+
 * type: array
 * default: null
 
