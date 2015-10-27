@@ -69,6 +69,8 @@ Allows to define additional views (i.e. ways to display the results).
     }
   ]
 ```
+* type: array
+* default: null
 
 ### rowCount
 Whether to display the row number or not.
