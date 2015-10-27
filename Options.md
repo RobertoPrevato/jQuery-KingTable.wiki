@@ -62,7 +62,7 @@ The enabled views to display the results. For detailed information about how to 
 * default: [{ value: "table" }, { value: "gallery" }]
 
 ### extraViews
-Allows to define additional views (i.e. ways to display the results), to add to the default ones (views option).
+Allows to define additional views (i.e. ways to display the results), to add to the default ones (views option). For detailed information about how to implement custom views, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Custom-views).
 ```js
   extraViews: [
     {
@@ -80,7 +80,6 @@ Allows to define additional views (i.e. ways to display the results), to add to 
 //base template for: "squares" view
 $.KingTable.Templates["king-table-squares"] = "<ul class=\"king-table-body squares\"></ul>";
 ```
-For detailed information about how to implement custom views, refer to the [dedicated wiki page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Custom-views).
 * type: array
 * default: null
 
