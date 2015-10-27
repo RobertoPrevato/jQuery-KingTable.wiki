@@ -21,17 +21,10 @@ The base template, can be either defined inside a script element with id = ""
 ```
 
 ```js
-$.KingTable.Templates["king-table-foo"] = "<div class=\"king-table-body\"></div>";
+$.KingTable.Templates["king-table-foo"] = "<div class='king-table-body'></div>";
 ```
 
-The function that returns the item template, must be specified inside the object that define the custom view. For example:
-```js
-
-```
-
-### How to disable the gallery view
-In order to disable the gallery view, which is enabled by default, configure the KingTable globally, this way:
-
+The function that returns the item template must be specified inside the object that define the custom view. For example:
 ```js
 $("#content").kingtable({
   url: "/api/colors",
@@ -45,6 +38,13 @@ $("#content").kingtable({
     }
   ]
 });
+```
+
+### How to disable the gallery view
+In order to disable the gallery view, which is enabled by default, configure the KingTable globally, this way:
+
+```js
+$.KingTable.prototype.views = [{ name: "Table", value: "table" }];
 ```
 
 ## How to style the gallery view
