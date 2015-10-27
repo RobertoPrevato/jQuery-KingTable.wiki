@@ -8,9 +8,9 @@ The options that control the available views for an instance of KingTable are: *
 
 ### How to define custom views
 To define custom views, it is necessary to:
-1. define the base template; which must contain an element with class "king-table-body"
-2. define the function that returns the template for a single item (using the Lodash template engine and the settings used by the KingTable
-3. include the custom view in the instance of KingTable
+* define the base template; which must contain an element with class "king-table-body"
+* define the function that returns the template for a single item (using the Lodash template engine and the settings used by the KingTable
+* include the custom view in the instance of KingTable
 
 The base template, can be either defined inside a script element with id = ""
 
