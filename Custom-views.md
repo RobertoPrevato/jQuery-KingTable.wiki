@@ -11,6 +11,8 @@ The KingTable widget supports two kinds of custom views:
 * views that are built by defining an item template
 * views that are completely custom, built using a resolver function
 
+***
+
 To define custom views of the first type, it is necessary to:
 * define the base template; which must contain an element with class "king-table-body"
 * define the function that returns the template for a single item (using the Lodash template engine and the settings used by the KingTable
@@ -43,7 +45,7 @@ $("#content").kingtable({
   ]
 });
 ```
-
+***
 To define custom views of the second type (with a resolver function), it is necessary to:
 * define the function that returns the built view, and injects it in the KingTable element
 For example, it is possible to build a graph using d3.js library.
