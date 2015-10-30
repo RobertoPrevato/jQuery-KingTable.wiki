@@ -18,7 +18,7 @@ $("#table-container").kingtable({
 });
 ```
 
-Another option is to specify a template for the id property, to generate an **a** element with an appropriate **href**. For example, let`s imagine that the id property of your object is called "_id".
+Another option is to specify a template for the id property. For example, let`s imagine that the id property of your object is called "_id", and that the link to a details view must be implemented using and **a** element.
 When instantiating the KingTable; it is possible to define links to details view using the columns option (like for any other property): 
 ```js
   columns: {
