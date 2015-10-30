@@ -18,6 +18,16 @@ $("#table-container").kingtable({
 });
 ```
 
+Another option is to specify a template for the id property, to generate an **a** element with an appropriate **href**. For example, let`s imagine that the id property of your object is called "_id".
+When instantiating the KingTable; it is possible to define links to details view using the columns option: 
+```js
+  columns: {
+    _id: {
+      name: "Id",
+      template: "<a href='/some/url/{{_id}}'>Go to details</a>"
+    },
+```
+
 ## How to make the height of the table body fixed
 To make the height of the table body fixed, apply a style to its wrapper (_king-table-container_):
 ```css
