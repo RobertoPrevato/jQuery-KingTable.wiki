@@ -7,7 +7,11 @@ The KingTable widget supports custom views to display the results; and by defaul
 The options that control the available views for an instance of KingTable are: **views**, and **extraViews**. When specifying extraViews, they are added to the list of default views; when specifying views, they override the list of default views.
 
 ### How to define custom views
-To define custom views, it is necessary to:
+The KingTable widget supports two kinds of custom views:
+* views that are built by defining an item template
+* views that are completely custom, built using a resolver function
+
+To define custom views of the first type, it is necessary to:
 * define the base template; which must contain an element with class "king-table-body"
 * define the function that returns the template for a single item (using the Lodash template engine and the settings used by the KingTable
 * include the custom view in the instance of KingTable
@@ -38,6 +42,24 @@ $("#content").kingtable({
     }
   ]
 });
+```
+
+To define custom views of the second type (with a resolver function), it is necessary to:
+* define the function that returns the built view, and injects it in the KingTable element
+For example, it is possible to build a graph using d3.js library.
+
+```js
+  extraViews: [
+    {
+      name: "Bubbles",
+      value: "bubbles",
+      resolver: function (items) {
+        //the context (this) is the instance of KingTable
+        //build the custom view, then inject it inside
+        this.$el.find(".king-table-body");
+      }
+    },
+  ]
 ```
 
 ### How to disable the gallery view
