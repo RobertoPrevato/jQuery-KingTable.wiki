@@ -57,8 +57,8 @@ For example, it is possible to build a graph using d3.js library.
       value: "bubbles",
       resolver: function (items) {
         //the context (this) is the instance of KingTable
-        //build the custom view, then inject it inside
-        this.$el.find(".king-table-body");
+        //build the custom view, then inject it inside the element
+        this.$el.find(".king-table-body").html("foo");
       }
     },
   ]
