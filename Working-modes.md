@@ -21,7 +21,7 @@ var table = new $.KingTable({
   fixed: true
 });
 ```
-Fixed tables perform search and pagination on the client side. This is not a decision of the plugin, but a necessity given by the task itself:
+Fixed tables perform search and pagination on the client side; but normal tables don`t do anything about sorting and filtering. This is not a decision of the plugin, but a necessity given by the task itself:
 * the purpose of server side pagination is to deal with collections that are too big, to be sent from server to client
 * when paginating, the page number depends upon the total amount of possible results (given the filters) and upon the order (e.g. order by "something")
 * therefore, when paginating server side, sorting and filtering must happen server side, too
