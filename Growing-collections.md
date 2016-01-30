@@ -10,8 +10,8 @@ Imagine a collection of items that, on average, has one new insert every three s
 A possible solution to handle this situation would be to use WebSockets, keep a connection open, and automatically add the items to the clients' tables, as new items are inserted to the collection. Or, alternatively to WebSockets, using AJAX polling. But this would cause a really poor customer experience: since the rows would rapidly change on the page as the users are reading them.
 
 ## Solution adopted for the KingTable
-The solution adopted for the KingTable widget consists of the following: it allows to obtain a timestamp from the server response, and sends this timestamp at each request, so that the server logic can fetch only the items inserted after this time.
-Upon refreshing a web page, or clicking the table "refresh" button, this timestamp is deleted from the client, so that the user can see the last items that were added to the collection. This way, even if a table has 20 new items every minute, the pagination doesn't change until the user actively refreshes the page, or clicks on the refresh button.
+The solution adopted for the KingTable widget consists of a `timestamp` filter: it allows to obtain a timestamp from the server response, and to send this timestamp at each request, so that the server logic can fetch only the items inserted after a certain time.
+This way, even if a table has 20 new items every minute, the pagination doesn't change until the user actively refreshes the page, or clicks on the refresh button. Upon refreshing a web page, or clicking the table "refresh" button, this timestamp filter is deleted from the client, so that the user can see the last items that were added to the collection.
 
 ## How to return the timestamp from the server
 The KingTable widget supports different ways to obtain a timestamp from the server:
