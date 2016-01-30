@@ -24,7 +24,7 @@ The timestamp is obtained from the response of requests used to fetch items.
 Once the KingTable widget receives a timestamp from the server, it includes the same timestamp at each subsequent web request, among the posted parameters, using "timestamp" as parameter name. Upon refresh, the timestamp is removed from the client side, so the latest items are fetched from the server.
 
 ## How the server logic should handle the timestamp
-When the server receives a web request to fetch items, it should handle the timestamp coming from client side as any other filter, returning only those items that were inserted _after_ this timestamp. If the timestamp is not included in the web request, it should ignore it (no filter).
+The server should handle a timestamp coming from client side as any other filter, returning only those items that were inserted _after_ this timestamp. If the timestamp is not included in the web request, it should ignore it (no filter).
 
 ## About the usage in the query string
 Unlike other filters (page number, page size, search), the timestamp filter is not included in the query string of the page. Even if this would allow to obtain the exact same results when sending a url, storing a bookmark, or refreshing the page; it could be confusing and produce undesired results.
