@@ -14,13 +14,14 @@ The solution adopted for the KingTable widget consists of the following: it allo
 Upon refreshing a web page, or clicking the table "refresh" button, this timestamp is deleted from the client, so that the user can see the last items that were added to the collection. This way, even if a table has 20 new items every minute, the pagination doesn't change until the user actively refreshes the page, or clicks on the refresh button.
 
 ## How to return the timestamp from the server
-The KingTable widget supports different ways to obtain a timestamp from the server, when performing requests to obtain collections:
+The KingTable widget supports different ways to obtain a timestamp from the server:
 * using a response header: "X-Timestamp", "Timestamp" or "Date"
 * adding a property to the catalog object: "date", "timestamp" or "time"
 The properties of the catalog object have precedence over response headers.
+The timestamp is obtained from the response of requests used to fetch items.
 
 ## How the timestamp is sent back to the server
-Once the KingTable widget receives a timestamp from the server, it includes the same timestamp at each subsequent web request, among the posted parameters, using "timestamp" as parameter name.
+Once the KingTable widget receives a timestamp from the server, it includes the same timestamp at each subsequent web request, among the posted parameters, using "timestamp" as parameter name. Upon refresh, the timestamp is removed from the client side.
 
 ## How the server logic should handle the timestamp
-When the server receives a web request to fetch items, it should handle the timestamp coming from client side, returning only those items that were inserted _after_ this timestamp. If the timestamp is not included in the web request, it should ignore it.
+When the server receives a web request to fetch items, it should handle the timestamp coming from client side as any other filter, returning only those items that were inserted _after_ this timestamp. If the timestamp is not included in the web request, it should ignore it (no filter).
