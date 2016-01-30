@@ -7,7 +7,7 @@ Imagine a collection of items that, on average, has one new insert every three s
 * The user clicks on the "Next page" button, going to page 2
 * Without proper handling, the table would display the first 20 items that were displayed on the first page, of 60 seconds before!
 
-A possible solution to handle this situation would be to use WebSockets, keep a connection open, and automatically add the items to the clients' tables, as new items are inserted to the collection. Or, alternatively to WebSockets, using AJAX polling. But this would cause a really poor customer experience: since the rows would rapidly change on the page as the users are reading them, possibly distracting them.
+A possible solution to handle this situation would be to use WebSockets, keep a connection open, and automatically add the items to the clients' tables, as new items are inserted to the collection. Or, alternatively to WebSockets, using AJAX polling. But this would cause a really poor customer experience: since the rows would rapidly change on the page as the users are reading them.
 
 ## Solution adopted for the KingTable
 The solution adopted for the KingTable widget consists of the following: it allows to obtain a timestamp from the server response, and sends this timestamp at each request, so that the server logic can fetch only the items inserted after this time.
