@@ -21,7 +21,7 @@ The properties of the catalog object have precedence over response headers.
 The timestamp is obtained from the response of requests used to fetch items.
 
 ## How the timestamp is sent back to the server
-Once the KingTable widget receives a timestamp from the server, it includes the same timestamp at each subsequent web request, among the posted parameters, using "timestamp" as parameter name. Upon refresh, the timestamp is removed from the client side.
+Once the KingTable widget receives a timestamp from the server, it includes the same timestamp at each subsequent web request, among the posted parameters, using "timestamp" as parameter name. Upon refresh, the timestamp is removed from the client side, so the latest items are fetched from the server.
 
 ## How the server logic should handle the timestamp
 When the server receives a web request to fetch items, it should handle the timestamp coming from client side as any other filter, returning only those items that were inserted _after_ this timestamp. If the timestamp is not included in the web request, it should ignore it (no filter).
