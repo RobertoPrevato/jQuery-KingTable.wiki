@@ -44,6 +44,7 @@ When receiving an AJAX response, it expects the following structure, if results 
   total: [number] // the total count of items that respect the given filters; excluding the pagination: for example 13000
 }
 ```
+For information about handling of fast growing collections, [refer to the dedicate page](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Growing-collections).
 
 ## Collection modes
 The KingTable widget supports both **optimized** and **simple** collections, where:
