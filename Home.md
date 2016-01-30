@@ -13,8 +13,9 @@
 * How to [implement custom event handlers](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Implementing-event-handlers).
 * [Custom views](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Custom-views).
 * How to [use with Electron](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-use-with-Electron).
-* [Themes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Themes)
-* [Styling recommendations](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Styling)
+* [Themes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Themes).
+* [Styling recommendations](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Styling).
+* [Support for fast growing collections](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Fast-growing-collections).
 
 ## Source code and repository information
 * About [code organization](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Code-Organization).
