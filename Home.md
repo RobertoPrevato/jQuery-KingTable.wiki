@@ -15,7 +15,7 @@
 * How to [use with Electron](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-use-with-Electron).
 * [Themes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Themes).
 * [Styling recommendations](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Styling).
-* [Support for fast growing collections](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Fast-growing-collections).
+* [Support for growing collections](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Fast-growing-collections).
 
 ## Source code and repository information
 * About [code organization](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Code-Organization).
