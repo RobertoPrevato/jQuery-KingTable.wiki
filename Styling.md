@@ -1,19 +1,25 @@
 This page is meant to provide some styling recommendations.
 
 ## Styling tables
-In order to have good looking tables, it is recommended to specify the columns width, on the basis of the information displayed by the table. Of course, this is just an advice and it`s a subjective matter.
+In order to have good looking tables, it is recommended to specify the columns width, on the basis of the information displayed by the table.
+The default Lodash plugin, generates HTML tables with header cells having a class matching the property name of displayed objects. The property names are formatted, so that camelCase properties get replaced into "camel-case".
 For example:
+```html
+  <th class="name sortable">...</th>
+  <th class="hsl-light sortable">...</th>
+  <th class="hsv-saturation sortable">...</th>
+```
 ```less
 #table-id {
   .king-table tr {
     th, td {
       padding: 5px 10px 2px 5px;
-      &:nth-child(1) {
+      &.hsl-light {
         width: 30px;
       }
       width: 160px;
-      &:nth-child(2) {
-        width: 200px;
+      &:hsv-saturation {
+        width: 80px;
       }
     }
   }
