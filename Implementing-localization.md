@@ -1,8 +1,8 @@
 The KingTable widget requires an utility to implement client side localization, which, for example, is used to display proper names of buttons (_refresh, page number, results per page, etc._).
 
 Currently the KingTable supports these two libraries:
-* [i18n-js](https://github.com/fnando/i18n-js)
 * [I.js](https://github.com/RobertoPrevato/I.js)
+* [i18n-js](https://github.com/fnando/i18n-js)
 
 The first should be used only if advanced features like parsing of dates, support for currencies, etc., **are not needed** in other parts of the application. The second should be used if advanced localization features are required in other parts of the application.
 
