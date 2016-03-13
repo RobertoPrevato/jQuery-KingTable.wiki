@@ -1,3 +1,10 @@
+* [Constructor options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#constructor-options)
+* [Columns options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#columns-options)
+* [Events](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#events)
+* [Overriding functions globally](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#overriding-functions-globally)
+* [Client side export options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#client-side-export-options)
+* [Defining columns schema default by property name](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#defining-columns-schema-default-by-property-name)
+
 ## Constructor options
 ### initialize
 Specify an initialize function to add custom initialization on top of the table core initialization.
@@ -106,7 +113,7 @@ Delay to start a search after the user stops typing into the search field, in mi
 ### useQueryString
 Whether to write and read filters inside the query string, or not. For usability, it is recommended to keep this option active.
 * type: boolean
-* default: true
+* default: false
 
 ### useLocalStorage
 Whether to write and read some settings using the local storage.
@@ -394,7 +401,7 @@ Or, to change the separator:
   }
 ```
 
-## exportHiddenProperties
+### exportHiddenProperties
 Whether to include hidden columns in the export files, or not.
 * type: boolean
 * default: false
