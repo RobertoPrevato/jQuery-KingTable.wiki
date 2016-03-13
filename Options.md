@@ -1,6 +1,7 @@
 * [Constructor options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#constructor-options)
 * [Columns options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#columns-options)
 * [Events](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#events)
+* [Defining new instantiable KingTable types](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#defining-new-instantiable-kingtable-types)
 * [Overriding functions globally](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#overriding-functions-globally)
 * [Client side export options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#client-side-export-options)
 * [Defining columns schema default by property name](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options#defining-columns-schema-default-by-property-name)
