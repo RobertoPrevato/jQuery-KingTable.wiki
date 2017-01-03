@@ -1,6 +1,7 @@
 # Documentation overview
 ## Basic plugin information
 * How to [integrate with your project](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-integrate-with-your-project).
+* How to [run the provided development server](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/How-to-run-the-development-server)
 * [Working modes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes).
 * [Minimum effort objective](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Minimum-effort).
 * List of available [options](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Options), including events and callback methods.
