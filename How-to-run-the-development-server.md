@@ -1,4 +1,4 @@
-A development server is required for the development of the KingTable plugin, since some features require server side pagination, sorting and filtering (since filtering and sorting affect pagination). Python Flask was chosen because it's a lightweight and convenient web framework (one of my two personal favorites).
+A development server is required for the development of the KingTable plugin, since some features require server side pagination, sorting and filtering (since filtering and sorting affect pagination). Python Flask was chosen because it's a lightweight and convenient web framework (one of my two personal favorites) and I love Python.
 Following are instructions on how to run a Flask development server.
 
 In order to run the provided development server it is necessary to use Python and Flask (either Python 2.x or 3.x).
