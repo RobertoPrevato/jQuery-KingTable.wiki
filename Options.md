@@ -200,6 +200,44 @@ _.extend(KingTable.Schemas.DefaultByType, {
 });
 ```
 
+### sortFunction
+Allows to specify a sort function to be used when sorting the items by a specific property. **NB:** client side sorting is only used for fixed tables that can be paginated client side.
+* type: function
+* default: undefined
+
+Example:
+```js
+var table = window.kingtable = new $.KingTable({
+  id: "operations-table",
+  $el: $("#content"),
+  data: [
+    { name: "A", price: "$ 50.00"},
+    { name: "B", price: "$ 20.40"},
+    { name: "C", price: "$ 10.40"},
+    { name: "D", price: "$ 30.21"},
+    { name: "E", price: "$ 40.50"},
+    { name: "F", price: "$ 6.50" },
+    { name: "G", price: "$ 140.50"}
+  ],
+  orderBy: "name",
+  sortOrder: "asc",
+  columns: {
+    name: "Name",
+    price: {
+      name: "Price",
+      sortFunction: function (a, b) {
+        // NB: return in ascending order (array is reversed automatically for descending order)
+        var priceOne = parseFloat(a.price.replace(/[^\d\.]/g, "")),
+            priceTwo = parseFloat(b.price.replace(/[^\d\.]/g, ""));
+        if (priceOne > priceTwo) return 1;
+        if (priceOne < priceTwo) return -1;
+        return 0;
+      }
+    }
+  }
+});
+```
+
 ### groupable
 Whether this column should allow for grouping, or not. (Grouping feature is not implemented, yet)
 * type: boolean
