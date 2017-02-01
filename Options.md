@@ -201,11 +201,16 @@ _.extend(KingTable.Schemas.DefaultByType, {
 ```
 
 ### sortFunction
-Allows to specify a sort function to be used when sorting the items by a specific property. **NB:** client side sorting is only used for fixed tables that can be paginated client side.
+Allows to specify a sort function to be used when sorting the items by a specific property. 
 * type: function
 * default: undefined
 
-Example:
+**Remarks:** 
+* client side sorting is only used for fixed tables that can be paginated client side.
+* the sorting function must be a regular JavaScript sort function
+* the sort function must return the items in ascending order - descending order is handled internally by the library
+
+_Example_:
 ```js
 var table = window.kingtable = new $.KingTable({
   id: "operations-table",
