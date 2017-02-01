@@ -201,7 +201,7 @@ _.extend(KingTable.Schemas.DefaultByType, {
 ```
 
 ### sortFunction
-Allows to specify a sort function to be used when sorting the items by a specific property. 
+Allows to specify a client side sort function for a specific property. 
 * type: function
 * default: undefined
 
