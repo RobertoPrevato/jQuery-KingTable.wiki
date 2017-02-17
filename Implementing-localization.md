@@ -75,7 +75,7 @@ _.extend(I.regional, {
 });
 ```
 
-Please refer to the [live demo](https://robertoprevato.github.io/demos/kingtable/index.html) and to the source code, to see a working example using I.js.
+Please refer to the [live demo](https://robertoprevato.github.io/demos/jqkingtable/index.html) and to the source code, to see a working example using I.js.
 
 ## Note about non-latin characters
 The KingTable widget includes a String.compare JavaScript function, that supports sorting of most latin characters. I apologize for people using non-latin alphabets, but currently I am totally ignorant about non-latin characters. For example, I don't know any asian alphabet and I have no idea how they should be sorted.

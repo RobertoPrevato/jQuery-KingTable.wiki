@@ -2,7 +2,7 @@ The KingTable widget supports custom views to display the results; and by defaul
 * table, which generates a _table_ element
 * gallery, which generates a _ul_ element
 
-![Tools](https://robertoprevato.github.io/demos/kingtable/images/custom-views.gif)
+![Tools](https://robertoprevato.github.io/demos/jqkingtable/images/custom-views.gif)
 
 The options that control the available views for an instance of KingTable are: **views**, and **extraViews**. When specifying extraViews, they are added to the list of default views; when specifying views, they override the list of default views.
 
