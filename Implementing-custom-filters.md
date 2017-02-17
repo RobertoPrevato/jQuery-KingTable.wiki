@@ -1,7 +1,7 @@
 This documentation explains how to implement custom filters view, using the provided jquery.kingtable-lodash.js plugin.
 
 ## Demo
-A live demo with custom filters is [available here](http://ugrose.com/content/demos/kingtable/complex-filters.html). In this demo, since the table is fixed (i.e. doesn't require ajax calls and server side pagination), filtering is implemented on the client side; therefore it is also useful to demonstrate how filters can be implemented using the KingTable widget.
+A live demo with custom filters is [available here](https://robertoprevato.github.io/demos/kingtable/complex-filters.html). In this demo, since the table is fixed (i.e. doesn't require ajax calls and server side pagination), filtering is implemented on the client side; therefore it is also useful to demonstrate how filters can be implemented using the KingTable widget.
 
 ## Example included in the source code
 The file *custom-filters.html*, included in the source code, contains a working example of custom filters view. Please notice that:
@@ -11,7 +11,7 @@ The file *custom-filters.html*, included in the source code, contains a working 
 
 As explained in other parts of the documentation; in order to see the example, is necessary to use a web server. Since the web server needs to implement certain methods, which are called by the client code using AJAX; it is recommended to use the provided [Flask](http://flask.pocoo.org/) development server.
 
-![custom-filters.html](http://ugrose.com/content/demos/kingtable/images/custom-filters.png)
+![custom-filters.html](https://robertoprevato.github.io/demos/kingtable/images/custom-filters.png)
 ## Code example
 This example shows how to implement a custom filters page.
 
@@ -78,7 +78,7 @@ The KingTable widget offers few methods to obtain the custom filters HTML. Given
 
 ## Client side filtering
 The KingTable provides methods that allow to implement rapidly client side filtering. Please notice that client side filtering makes sense only when server side pagination is **not** required, therefore only for relatively small collections (ref. [working modes](https://github.com/RobertoPrevato/jQuery-KingTable/wiki/Working-modes)).
-[A demo is available here](http://ugrose.com/content/demos/kingtable/complex-filters.html).
+[A demo is available here](https://robertoprevato.github.io/demos/kingtable/complex-filters.html).
 
 This example shows how to implement filters for a fixed table, using JavaScript:
 ```js

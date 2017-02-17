@@ -1,6 +1,6 @@
 The KingTable widget allows to implement custom tools easily. Using the tools option, is possible to define new menus that will be displayed in the menu under the cog icon.
 
-![Tools](http://ugrose.com/content/demos/kingtable/images/tools.gif)
+![Tools](https://robertoprevato.github.io/demos/kingtable/images/tools.gif)
 
 This example shows how to add an additional menu:
 ```js
@@ -71,7 +71,7 @@ This example shows how to implement sub menus:
   }
 ```
 
-![Submenus](http://ugrose.com/content/demos/kingtable/images/submenus.png)
+![Submenus](https://robertoprevato.github.io/demos/kingtable/images/submenus.png)
 
 Currently, the KingTable widget supports these kinds of menu items:
 ```js
